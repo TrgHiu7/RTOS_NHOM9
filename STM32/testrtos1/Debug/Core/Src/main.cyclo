@@ -1,0 +1,16 @@
+../Core/Src/main.c:87:6:HAL_GPIO_EXTI_Callback	4
+../Core/Src/main.c:110:6:Calculate_Wind_Direction	9
+../Core/Src/main.c:128:6:Delay_us	2
+../Core/Src/main.c:134:6:Set_Pin_Output	1
+../Core/Src/main.c:143:6:Set_Pin_Input	1
+../Core/Src/main.c:152:9:DHT11_Read_Byte	7
+../Core/Src/main.c:174:6:Read_DHT11	8
+../Core/Src/main.c:221:5:main	1
+../Core/Src/main.c:300:6:SystemClock_Config	3
+../Core/Src/main.c:340:13:MX_I2C1_Init	2
+../Core/Src/main.c:374:13:MX_TIM2_Init	4
+../Core/Src/main.c:419:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:452:13:MX_GPIO_Init	1
+../Core/Src/main.c:512:6:StartDefaultTask	1
+../Core/Src/main.c:577:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:595:6:Error_Handler	1
